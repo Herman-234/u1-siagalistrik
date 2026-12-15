@@ -1,0 +1,285 @@
+{
+  "tool": "U1 SiagaListrik / OutageGuard (prototype, unvalidated on physical U1)",
+  "time": {
+    "source_used": "slicer",
+    "slicer_estimate_s": 2880.0,
+    "slicer_comment": "estimated printing time (normal mode) = 48m 0s",
+    "motion_estimate_s": 440.3688691193458,
+    "scale_factor": 6.539971832612632,
+    "total_s": 2879.9999999999964,
+    "total_hms": "48m00s"
+  },
+  "print": {
+    "layers_detected": 12,
+    "total_layers_comment": 12,
+    "tools_used": [
+      0,
+      1
+    ],
+    "toolchanges": 8,
+    "max_bed_c": 60.0,
+    "max_nozzle_c": 210.0,
+    "filament_mm_extruded": 431.9999999999973
+  },
+  "energy": {
+    "total_wh": 194.21781244665516,
+    "avg_power_w": 242.77226555831928,
+    "config": {
+      "base_w": 25.0,
+      "bed_max_w": 350.0,
+      "nozzle_max_w": 60.0,
+      "ambient_c": 25.0,
+      "bed_ref_c": 100.0,
+      "nozzle_ref_c": 250.0,
+      "inactive_nozzle_duty_factor": 0.35,
+      "accel_fudge": 1.15,
+      "toolchange_s": 5.0,
+      "nozzle_heat_c_per_min": 180.0,
+      "bed_heat_c_per_min": 20.0,
+      "pause_nozzle_c": 150.0,
+      "pause_keep_bed": true
+    },
+    "assumptions": [
+      "Defaults are placeholders, NOT measured Snapmaker U1 values.",
+      "Duty cycle is linear in target temperature (ambient->ref).",
+      "Only the active nozzle draws full duty; standby tools draw inactive_nozzle_duty_factor of theirs.",
+      "Heat-wait (M109/M190) time estimated from heat-rate config.",
+      "Toolchange adds toolchange_s each; set 0 if slicer moves already include it."
+    ]
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "duration_s": 252.68447173898466,
+      "energy_wh": 17.86104867829082,
+      "start_s": 0.0,
+      "z_mm": 0.2,
+      "cumulative_wh": 17.86104867829082,
+      "remaining_wh_after": 176.35676376836435,
+      "avg_power_w": 254.46666666666664
+    },
+    {
+      "layer": 1,
+      "duration_s": 218.03786491996124,
+      "energy_wh": 15.412046859249854,
+      "start_s": 252.68447173898466,
+      "z_mm": 0.4,
+      "cumulative_wh": 33.27309553754068,
+      "remaining_wh_after": 160.94471690911448,
+      "avg_power_w": 254.4666666666667
+    },
+    {
+      "layer": 2,
+      "duration_s": 250.73772408302443,
+      "energy_wh": 17.663115886359314,
+      "start_s": 470.7223366589458,
+      "z_mm": 0.6,
+      "cumulative_wh": 50.93621142389999,
+      "remaining_wh_after": 143.28160102275518,
+      "avg_power_w": 253.60051991952554
+    },
+    {
+      "layer": 3,
+      "duration_s": 250.73772408302443,
+      "energy_wh": 17.72340624765419,
+      "start_s": 721.4600607419701,
+      "z_mm": 0.8,
+      "cumulative_wh": 68.65961767155417,
+      "remaining_wh_after": 125.55819477510099,
+      "avg_power_w": 254.46614674714115
+    },
+    {
+      "layer": 4,
+      "duration_s": 218.03786491996124,
+      "energy_wh": 15.412046859249854,
+      "start_s": 972.1977848249943,
+      "z_mm": 1.0,
+      "cumulative_wh": 84.07166453080403,
+      "remaining_wh_after": 110.14614791585113,
+      "avg_power_w": 254.4666666666667
+    },
+    {
+      "layer": 5,
+      "duration_s": 250.73772408302443,
+      "energy_wh": 17.663115886359314,
+      "start_s": 1190.2356497449555,
+      "z_mm": 1.2,
+      "cumulative_wh": 101.73478041716334,
+      "remaining_wh_after": 92.48303202949182,
+      "avg_power_w": 253.60051991952554
+    },
+    {
+      "layer": 6,
+      "duration_s": 250.73772408302443,
+      "energy_wh": 16.31117280415911,
+      "start_s": 1440.9733738279795,
+      "z_mm": 1.4,
+      "cumulative_wh": 118.04595322132245,
+      "remaining_wh_after": 76.17185922533271,
+      "avg_power_w": 234.1898185034547
+    },
+    {
+      "layer": 7,
+      "duration_s": 218.03786491996124,
+      "energy_wh": 13.998838475509356,
+      "start_s": 1691.7110979110034,
+      "z_mm": 1.6,
+      "cumulative_wh": 132.0447916968318,
+      "remaining_wh_after": 62.173020749823365,
+      "avg_power_w": 231.13333333333318
+    },
+    {
+      "layer": 8,
+      "duration_s": 250.73772408302443,
+      "energy_wh": 16.037963971006373,
+      "start_s": 1909.7489628309643,
+      "z_mm": 1.8,
+      "cumulative_wh": 148.08275566783817,
+      "remaining_wh_after": 46.13505677881699,
+      "avg_power_w": 230.2671865861921
+    },
+    {
+      "layer": 9,
+      "duration_s": 250.73772408302443,
+      "energy_wh": 16.09825433230125,
+      "start_s": 2160.486686913987,
+      "z_mm": 2.0,
+      "cumulative_wh": 164.18101000013942,
+      "remaining_wh_after": 30.036802446515736,
+      "avg_power_w": 231.13281341380772
+    },
+    {
+      "layer": 10,
+      "duration_s": 218.03786491996124,
+      "energy_wh": 13.998838475509356,
+      "start_s": 2411.224410997011,
+      "z_mm": 2.2,
+      "cumulative_wh": 178.17984847564878,
+      "remaining_wh_after": 16.037963971006377,
+      "avg_power_w": 231.13333333333318
+    },
+    {
+      "layer": 11,
+      "duration_s": 250.73772408302443,
+      "energy_wh": 16.037963971006373,
+      "start_s": 2629.262275916972,
+      "z_mm": 2.4,
+      "cumulative_wh": 194.21781244665516,
+      "remaining_wh_after": 0.0,
+      "avg_power_w": 230.2671865861921
+    }
+  ],
+  "safe_pause_points": [
+    {
+      "pause_before_layer": 0,
+      "at_offset_s": 0.0,
+      "at_offset_hms": "0m00s",
+      "cumulative_wh_before": 0.0,
+      "remaining_wh": 194.21781244665516
+    },
+    {
+      "pause_before_layer": 1,
+      "at_offset_s": 252.68447173898466,
+      "at_offset_hms": "4m13s",
+      "cumulative_wh_before": 17.86104867829082,
+      "remaining_wh": 176.35676376836435
+    },
+    {
+      "pause_before_layer": 2,
+      "at_offset_s": 470.7223366589458,
+      "at_offset_hms": "7m51s",
+      "cumulative_wh_before": 33.27309553754068,
+      "remaining_wh": 160.94471690911448
+    },
+    {
+      "pause_before_layer": 3,
+      "at_offset_s": 721.4600607419701,
+      "at_offset_hms": "12m01s",
+      "cumulative_wh_before": 50.93621142389999,
+      "remaining_wh": 143.28160102275518
+    },
+    {
+      "pause_before_layer": 4,
+      "at_offset_s": 972.1977848249943,
+      "at_offset_hms": "16m12s",
+      "cumulative_wh_before": 68.65961767155417,
+      "remaining_wh": 125.55819477510099
+    },
+    {
+      "pause_before_layer": 5,
+      "at_offset_s": 1190.2356497449555,
+      "at_offset_hms": "19m50s",
+      "cumulative_wh_before": 84.07166453080403,
+      "remaining_wh": 110.14614791585113
+    },
+    {
+      "pause_before_layer": 6,
+      "at_offset_s": 1440.9733738279795,
+      "at_offset_hms": "24m01s",
+      "cumulative_wh_before": 101.73478041716334,
+      "remaining_wh": 92.48303202949182
+    },
+    {
+      "pause_before_layer": 7,
+      "at_offset_s": 1691.7110979110034,
+      "at_offset_hms": "28m12s",
+      "cumulative_wh_before": 118.04595322132245,
+      "remaining_wh": 76.17185922533271
+    },
+    {
+      "pause_before_layer": 8,
+      "at_offset_s": 1909.7489628309643,
+      "at_offset_hms": "31m50s",
+      "cumulative_wh_before": 132.0447916968318,
+      "remaining_wh": 62.173020749823365
+    },
+    {
+      "pause_before_layer": 9,
+      "at_offset_s": 2160.486686913987,
+      "at_offset_hms": "36m00s",
+      "cumulative_wh_before": 148.08275566783817,
+      "remaining_wh": 46.13505677881699
+    },
+    {
+      "pause_before_layer": 10,
+      "at_offset_s": 2411.224410997011,
+      "at_offset_hms": "40m11s",
+      "cumulative_wh_before": 164.18101000013942,
+      "remaining_wh": 30.036802446515736
+    },
+    {
+      "pause_before_layer": 11,
+      "at_offset_s": 2629.262275916972,
+      "at_offset_hms": "43m49s",
+      "cumulative_wh_before": 178.17984847564878,
+      "remaining_wh": 16.037963971006377
+    }
+  ],
+  "ups": {
+    "nameplate_wh": 600.0,
+    "efficiency": 0.85,
+    "usable_fraction": 1.0,
+    "usable_wh": 510.0,
+    "runtime_at_avg_power_h": 2.100734195593222,
+    "covers_full_print": true,
+    "exhaustion_if_outage_at_start": null
+  },
+  "outage": {
+    "start_offset_s": 1200.0,
+    "end_offset_s": 3000.0,
+    "duration_min": 30.0,
+    "overlaps_print": true,
+    "energy_during_outage_wh": 109.45826747470716,
+    "remaining_wh_at_outage_start": 109.45826747470743,
+    "pause_hold_power_w": 221.66666666666669
+  },
+  "recommendation": {
+    "code": "FINISH_ON_UPS",
+    "pause_before_layer": null
+  },
+  "latest_safe_start": {
+    "finish_before_outage": "2026-12-14T18:32",
+    "note": "Latest start that finishes before the outage begins (no UPS reliance). Starting later relies on UPS/pause plan."
+  },
+  "warnings": []
+}

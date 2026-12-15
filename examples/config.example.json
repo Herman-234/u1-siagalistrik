@@ -1,0 +1,1 @@
+{"accel_fudge":1.15,"ambient_c":25.0,"base_w":25.0,"bed_heat_c_per_min":20.0,"bed_max_w":350.0,"bed_ref_c":100.0,"inactive_nozzle_duty_factor":0.35,"nozzle_heat_c_per_min":180.0,"nozzle_max_w":60.0,"nozzle_ref_c":250.0,"pause_keep_bed":true,"pause_nozzle_c":150.0,"toolchange_s":5.0}
